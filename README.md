@@ -1,5 +1,8 @@
 # Scope Highlighter (Burp Montoya extension)
 
+> **Note:** This extension was written entirely by Claude. I only specified and
+> tested it. Read it before trusting it on an engagement.
+
 Highlights Proxy HTTP history rows by scope, configured live in the extension's own tab:
 
 - **In scope** (`[scope]`) — left uncolored (normal rows)
