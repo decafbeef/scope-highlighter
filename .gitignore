@@ -1,0 +1,8 @@
+# Build output (the jar is published as a GitHub release, not committed)
+build/
+lib/
+*.jar
+*.class
+
+# Local tooling
+.claude/
